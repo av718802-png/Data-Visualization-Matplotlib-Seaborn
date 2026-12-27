@@ -1,0 +1,39 @@
+# Data Visualization with Matplotlib & Seaborn
+
+## Project Overview
+This project focuses on visualizing the Iris dataset using Python, Matplotlib, Seaborn, and Pandas. It helps understand data patterns through different charts and graphs.
+
+## Dataset
+- Dataset: Iris Dataset
+- Total Records: 150
+- Total Columns: 5
+- Flower Species: Setosa, Versicolor, Virginica
+
+## Technologies Used
+- Python
+- Pandas
+- Matplotlib
+- Seaborn
+
+## Visualizations Created
+1. Bar Chart – Average Petal Length by Species
+2. Scatter Plot – Sepal Length vs Petal Length
+3. Histograms – Distribution of Iris Measurements
+4. Box Plot – Petal Length Distribution by Species
+5. Correlation Matrix
+6. Correlation Heatmap
+
+## Key Observations
+- Virginica has the highest average petal length.
+- Setosa has the smallest petal length.
+- Petal length and petal width have a strong positive correlation.
+- The scatter plot shows differences between the three flower species.
+
+## How to Run
+1. Install required libraries:
+   pip install pandas matplotlib seaborn
+2. Run the Python file:
+   python data_visualization.py
+
+## Author
+Vikash Vishwakarma
